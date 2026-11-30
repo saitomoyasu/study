@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내가 글을 쓰는 이유｜韓国語読本</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6f9;--card:#fff;--ink:#3b2f40;--sub:#7d6c85;--line:#f3dce7;--pink:#ff7fa8;--chip:#ffe4ee;--lav:#ece6ff;--lavInk:#6a4fd1;--mint:#dff7ee;--mintInk:#1f8a68;--tab:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1822;--card:#282130;--ink:#f4eaf6;--sub:#b9a9c4;--line:#3b3045;--pink:#ff93b5;--chip:#43283a;--lav:#32295a;--lavInk:#c4b5ff;--mint:#1f3a33;--mintInk:#8fe3c5;--tab:#282130}}
+:root[data-theme="dark"]{--bg:#1d1822;--card:#282130;--ink:#f4eaf6;--sub:#b9a9c4;--line:#3b3045;--pink:#ff93b5;--chip:#43283a;--lav:#32295a;--lavInk:#c4b5ff;--mint:#1f3a33;--mintInk:#8fe3c5;--tab:#282130}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic","Noto Sans KR","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;line-height:1.8;font-size:16px}
+.ko{font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+header{text-align:center;padding:18px 8px 8px}
+header h1{margin:0;font-family:"Noto Sans KR",sans-serif;font-size:clamp(1.5rem,6vw,2.1rem);font-weight:700;line-height:1.4}
+header p{margin:6px 0 0;color:var(--sub);font-size:.95rem}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:18px 0 22px;position:sticky;top:env(safe-area-inset-top,0px);padding:8px 0;background:var(--bg);z-index:5}
+.tabs button{flex:1 1 30%;min-width:96px;border:2px solid var(--line);background:var(--tab);color:var(--ink);font:inherit;font-weight:700;padding:10px 8px;border-radius:999px;cursor:pointer}
+.tabs button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.tabs button[aria-selected="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+.panel{display:none}.panel.on{display:block}
+.lead{background:var(--lav);color:var(--ink);border-radius:20px;padding:14px 18px;margin:0 0 18px;font-size:.95rem}
+.card{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:18px 20px;margin:0 0 16px}
+.card h2{margin:0 0 10px;font-size:1.05rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.n{flex:none;background:var(--chip);color:var(--pink);border-radius:999px;min-width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+.essay p{margin:0;font-size:1.08rem;line-height:2.05;word-break:keep-all;overflow-wrap:break-word}
+.tr{margin:0 0 10px;color:var(--sub);font-size:.95rem}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.pills li{background:var(--mint);color:var(--mintInk);border-radius:999px;padding:3px 12px;font-size:.88rem}
+.pills li.w{background:var(--chip);color:var(--ink)}
+.card p{margin:0 0 8px}
+.card p:last-child{margin-bottom:0}
+.tag{display:inline-block;background:var(--lav);color:var(--lavInk);border-radius:12px;padding:0 10px;font-size:.85rem;font-weight:700}
+.eg{background:var(--bg);border-radius:14px;padding:8px 12px;margin:8px 0 0;font-size:.95rem}
+ol,ul.l{margin:6px 0 0;padding-left:1.3em}
+@media(min-width:700px){.wrap{padding-top:32px}.card{padding:22px 26px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>내가 글을 쓰는 이유</h1>
+<p>わたしが文章を書く理由｜韓国語読本 🌸</p>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="読むページ">
+<button role="tab" aria-selected="true" data-p="p1">📖 本編</button>
+<button role="tab" aria-selected="false" data-p="p2">🌱 中級の解説</button>
+<button role="tab" aria-selected="false" data-p="p3">🌟 高級の解説</button>
+</nav>
+
+<!-- 本編 -->
+<section id="p1" class="panel on essay ko" aria-label="本編">
+<div class="card"><h2><span class="n">1</span></h2><p>소설을 쓰는 건 어렸을 때부터의 꿈이었다.<br>작은 꿈.<br>소설을 좋아하는 소년은 아니었다.<br>국어 시간에 교과서에 있는 소설을 읽는 정도,<br>그리고 학교에서 독후감 제출 숙제를 위해<br>방학 동안 책을 읽는 정도였다.</p></div>
+<div class="card"><h2><span class="n">2</span></h2><p>어른이 되고서는 소설보다는 영화, 드라마를 보았다.<br>원작이 있는 영상은 원작을 읽을 경우도 있었지만<br>모두 다 읽는 것도 아니었다.</p></div>
+<div class="card"><h2><span class="n">3</span></h2><p>군대에 가서 일본어 소설을 읽기 시작했다.<br>일본어를 안 까먹기 위해서였다.<br>무라카미 하루키, 가네시로 가즈키, 미야베 미유키.<br>이 세 작가의 책을 많이 읽었다.<br><br>이시다 이라라는 작가는 드라마 IWGP의 원작자라서<br>몇 편 읽어 보았지만 그다지 재밌지는 않았다.</p></div>
+<div class="card"><h2><span class="n">4</span></h2><p>어쨌든 그러면서도 소설을 써 보고 싶다는 막연한 꿈을 가지고 지내왔다.<br><br>일을 관두게 되었다.<br>시간이 생겼다.<br>이때가 아니면 안 될 것 같았다.<br><br>물론 장편소설을 쓸 문장력은 나에게 없다.<br>상상력도 늘 방송에서 했던 3~4분 정도 분량의 대본 정도이다.<br>단편소설을 써 보기로 한다.<br>생각보다 어려웠다.</p></div>
+<div class="card"><h2><span class="n">5</span></h2><p>AI가 있어서 그래도 다행이었다.<br>대충 막 써도 틀린 글자를 잡아 주고 표현도 고쳐 주고<br>가끔은 내용의 추가도 도와준다.<br><br>단, AI가 있다고 해서 내 소설이 좋아지는 건 아닌 것 같다.</p></div>
+<div class="card"><h2><span class="n">6</span></h2><p>한국어도 일본어도 둘 다 가능하기에<br>일단은 일본어로 소설을 써 본다.<br><br>일본어의 표현과 한국어의 표현은 전혀 다르다.<br>각자의 장점이 있다.<br>각자의 장점을 이해할 수 있는 그녀와 각각의 언어로 대화하며<br>색다른 경험을 할 수 있는 게 좋은 것처럼<br>내 작품도 각각의 매력으로 전달되었으면 좋겠다.</p></div>
+<div class="card"><h2><span class="n">7</span></h2><p>로맨스가 많아졌다.<br>그녀의 영향이 크다.<br>아니, 거의 전부 그녀 때문이다.<br>젠장…<br>기쁘다.</p></div>
+<div class="card"><h2><span class="n">8</span></h2><p>인스타에서 시나 소설의 표현을 소개하는 영상을 보게 된다.<br>너무나도 멋진 표현이 많다.<br>따라 하기도 하지만 나도 나만의 표현을 만들어 보고 싶어진다.</p></div>
+<div class="card"><h2><span class="n">9</span></h2><p>아직은 초보자다.<br>이제 3개월 차다.<br>너무나도 부족하지만<br>그래도 재미있게 읽어 주며<br>늘 기쁘게 받아 주는 그녀가 있기에 매번 글을 쓰는 게 신이 난다.<br><br>키보드를 두드리는 리듬은<br>그녀를 향한 가슴의 콩닥거림과 비슷할 정도로<br>글을 쓰는 것은 행복하다.</p></div>
+</section>
+
+<!-- 中級 -->
+<section id="p2" class="panel" aria-label="中級の解説">
+<p class="lead">本文は<b class="ko">한다체</b>（日記・エッセイの書き言葉。日本語の「〜だ。〜た。」）で書かれています。各パートの<b>日本語訳</b>と、おさえたい<b>文法</b>・<b>語彙</b>を並べました。</p>
+
+<div class="card"><h2><span class="n">1</span>子どものころの夢</h2>
+<p class="tr">小説を書くことは、幼いころからの夢だった。小さな夢。小説が好きな少年ではなかった。国語の時間に教科書の小説を読む程度、読書感想文の宿題のために休みのあいだ本を読む程度だった。</p>
+<ul class="pills ko"><li>~는 건（=것은）</li><li>~(으)ㄹ 때</li><li>~는 정도</li><li>~기 위해</li><li>이었다／였다</li><li>아니었다</li><li class="w">독후감 読書感想文</li><li class="w">방학 長期休み</li></ul></div>
+
+<div class="card"><h2><span class="n">2</span>大人になって</h2>
+<p class="tr">大人になってからは、小説よりも映画やドラマを見た。原作のある映像は原作を読む場合もあったが、全部読むわけでもなかった。</p>
+<ul class="pills ko"><li>~고서는</li><li>N보다는</li><li>~(으)ㄹ 경우도 있다</li><li>~는 것도 아니다</li><li class="w">원작 原作</li><li class="w">경우 場合</li></ul></div>
+
+<div class="card"><h2><span class="n">3</span>日本語の小説との出会い</h2>
+<p class="tr">軍隊に行って日本語の小説を読みはじめた。日本語を忘れないためだった。村上春樹、金城一紀、宮部みゆき。この三人の本をたくさん読んだ。石田衣良という作家は、ドラマ「IWGP」の原作者なので何編か読んでみたが、それほど面白くはなかった。</p>
+<ul class="pills ko"><li>~아/어 가서</li><li>~기 시작하다</li><li>안＋動詞</li><li>~(이)라는</li><li>~아/어 보다</li><li>그다지~지 않다</li><li class="w">까먹다 忘れる（口語）</li><li class="w">편 ～編</li></ul></div>
+
+<div class="card"><h2><span class="n">4</span>書くと決めたとき</h2>
+<p class="tr">とにかく、小説を書いてみたいという漠然とした夢を持って過ごしてきた。仕事を辞めることになった。時間ができた。今でなければだめな気がした。長編を書く文章力は自分にはない。想像力も、いつも放送で書いた3〜4分ほどの台本くらいだ。短編を書いてみることにする。思ったより難しかった。</p>
+<ul class="pills ko"><li>~게 되다</li><li>~이/가 아니면 안 되다</li><li>~(으)ㄹ 것 같다</li><li>~기로 하다</li><li>~고 싶다는 꿈</li><li class="w">막연하다 漠然としている</li><li class="w">관두다 やめる（口語）</li></ul></div>
+
+<div class="card"><h2><span class="n">5</span>AIという道具</h2>
+<p class="tr">AIがいて、それでもよかった。適当に書いても、間違った字を見つけて、表現も直して、ときには内容の追加も手伝ってくれる。ただ、AIがいるからといって、自分の小説がよくなるわけではないと思う。</p>
+<ul class="pills ko"><li>~아/어 주다</li><li>~아/어도</li><li>~다고 해서</li><li>~는 건 아니다</li><li>돕다→도와주다（ㅂ変格）</li><li class="w">틀리다 間違う</li><li class="w">대충 適当に</li></ul></div>
+
+<div class="card"><h2><span class="n">6</span>二つの言葉</h2>
+<p class="tr">韓国語も日本語もできるので、とりあえず日本語で小説を書いてみる。二つの言葉の表現はまったく違い、それぞれに長所がある。それぞれの長所を分かる彼女と、それぞれの言葉で話して、ひと味違う経験ができるのがうれしいように、自分の作品もそれぞれの魅力で伝わったらいい。</p>
+<ul class="pills ko"><li>~기에</li><li>~(으)ㄹ 수 있다</li><li>~(으)며</li><li>~는 것처럼</li><li>~았/었으면 좋겠다</li><li>전달되다（受身）</li><li class="w">장점 長所</li><li class="w">색다르다 ひと味違う</li></ul></div>
+
+<div class="card"><h2><span class="n">7</span>気持ちの変化</h2>
+<p class="tr">ロマンスが増えた。彼女の影響が大きい。いや、ほとんど全部、彼女のせいだ。ちくしょう…。うれしい。</p>
+<ul class="pills ko"><li>形容詞＋아/어지다</li><li>N 때문이다（～のせい）</li><li>N 덕분이다（～のおかげ）</li><li class="w">젠장 ちくしょう</li><li class="w">기쁘다 うれしい</li></ul></div>
+
+<div class="card"><h2><span class="n">8</span>表現を学ぶ</h2>
+<p class="tr">インスタで、詩や小説の表現を紹介する動画を見かける。素敵な表現がたくさんある。まねもするけれど、自分だけの表現を作ってみたくなる。</p>
+<ul class="pills ko"><li>~게 되다（見かける）</li><li>~기도 하다</li><li>N만의</li><li>~고 싶어지다</li><li class="w">따라 하다 まねする</li><li class="w">만들다（ㄹ語幹）</li></ul></div>
+
+<div class="card"><h2><span class="n">9</span>書くよろこび</h2>
+<p class="tr">まだ初心者だ。もう3か月目だ。足りないところだらけだけれど、面白がって読んでくれて、いつもうれしそうに受け止めてくれる彼女がいるから、毎回書くのが楽しい。キーボードをたたくリズムは、彼女へのどきどきに似ているほど、書くことは幸せだ。</p>
+<ul class="pills ko"><li>N 차（～か月目）</li><li>~는 게</li><li>N를 향한</li><li>~(으)ㄹ 정도로</li><li class="w">신이 나다 わくわくする</li><li class="w">콩닥거리다 どきどきする</li></ul></div>
+</section>
+
+<!-- 高級 -->
+<section id="p3" class="panel" aria-label="高級の解説">
+<p class="lead">TOPIK6級の人が、もう一歩「ことばの手ざわり」に近づくための解説です。文法の意味より、<b>選び方・ニュアンス・文体</b>を中心にまとめました。</p>
+
+<div class="card"><h2>🌷 体言止めと「間」の設計</h2>
+<p class="ko">「작은 꿈.」「젠장…」「기쁘다.」のように、短い句や一語で文を切る書き方は、読者に息継ぎの間を与えます。散文詩のように行を改めるのも、SNS時代の韓国語エッセイでよく見る形です。</p>
+<p>もう一つの特徴は<b class="ko">~는 정도</b>の反復です。「읽는 정도」「읽는 정도였다」「대본 정도이다」と重ねることで、自分の経験を控えめに見せる謙遜のリズムが生まれています。</p></div>
+
+<div class="card"><h2>🍡 口語と文語のブレンド</h2>
+<p class="ko">관두다・까먹다・막・젠장・신이 나다 のような口語と、문장력・원작자・분량 のような漢字語が一つの文章に同居しています。これは「親しみのある書き言葉」で、ブログやエッセイでは自然です。</p>
+<p>改まった文章に直すなら、<span class="ko">관두다→그만두다、까먹다→잊다、막 써도→아무렇게나 써도</span>のように言い換えます。場面に合わせて語を選べるのが上級者の力です。</p></div>
+
+<div class="card"><h2>🧩 틀리다と다르다</h2>
+<p class="ko">本文には<span class="tag">틀린 글자</span>（間違った字）と<span class="tag">전혀 다르다</span>（まったく違う）が出てきます。日本語の「違う」は両方を含むため、日本人学習者が混同しやすい組み合わせです。</p>
+<p>正誤の話なら<b class="ko">틀리다</b>、異なる話なら<b class="ko">다르다</b>。「정답이 틀렸다」「생각이 다르다」で感覚を確かめましょう。</p></div>
+
+<div class="card"><h2>☁️ 断定を避ける文末</h2>
+<p class="ko">아닌 것 같다、재밌지는 않았다 のような言い方は、断定をやわらげるクッションです。「재미없었다」と言い切るより控えめで、書き手の距離感が伝わります。</p>
+<p class="ko">~는 건 아니다（部分否定）、~(으)ㄴ 것 같다（婉曲）は、日本語の「〜わけではない」「〜気がする」より広く使われます。</p></div>
+
+<div class="card"><h2>🎁 「~아/어 주다」の連鎖</h2>
+<p class="ko">잡아 주고, 고쳐 주고, 도와준다 のように<b>주다</b>を重ねると、AIの働きが「してくれること」として立ち上がります。そして後半の 읽어 주며 / 받아 주는 では、同じ形が感謝の気持ちを運んでいます。</p>
+<p>日本語の「〜てくれる」とほぼ対応しますが、韓国語では書き言葉でも自然に重ねられます。日本語に訳すときは、重なりすぎたら一部を省くと読みやすくなります。</p></div>
+
+<div class="card"><h2>🔁 自動詞・受身の日韓ズレ</h2>
+<p class="ko">日本語の自動詞「増える・伝わる・できる」は、韓国語では次のように対応します。</p>
+<ul class="l ko"><li>많아지다（増える）：形容詞＋아/어지다</li><li>전달되다（伝わる）：하다→되다の受身</li><li>시간이 생기다（時間ができる）：専用の動詞</li></ul>
+<p>自他の対応は一対一ではないので、例文ごと覚えるのが近道です。</p></div>
+
+<div class="card"><h2>🔎 띄어쓰기の落とし穴</h2>
+<p class="ko">依存名詞（것・수・때・정도・때문・차）は前の語と離します：<span class="tag">쓸 수 있는</span>、<span class="tag">그녀 때문</span>、<span class="tag">3개월 차</span>。補助用言は<b>써 보다／써보다</b>の両方が認められていますが、一つの文章では統一します。</p></div>
+
+<div class="card"><h2>🪄 類義語のニュアンス</h2>
+<ul class="l ko"><li>그다지／별로／그리：별로は口語的、그다지は少し文章寄り</li><li>막연하다／애매하다／모호하다：막연하다は「ぼんやり、はっきりしない見通し」</li><li>부족하다／모자라다：부족하다は不足と未熟さ、모자라다は量の足りなさ</li></ul></div>
+
+<div class="card"><h2>✏️ 応用課題</h2>
+<ol>
+<li>全文を<b class="ko">합쇼체</b>（~습니다）に書き換え、문체の印象の違いを感じてみる。</li>
+<li>次の日本語を韓国語にする：「時間ができたので、今でなければだめな気がした」／「AIがいても、作品が自然によくなるわけではない」。</li>
+<li>本文の筆者になったつもりで、彼女への返事を한다체で400字ほど書く。</li>
+<li>「자신만의 표현」を探して、日記に3文書く。</li>
+</ol></div>
+</section>
+</div>
+
+<script>
+(function(){
+var tabs=document.querySelectorAll('.tabs button'),ps=document.querySelectorAll('.panel');
+tabs.forEach(function(b){b.addEventListener('click',function(){
+tabs.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
+ps.forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});
+window.scrollTo({top:0});
+})});
+})();
+</script>
+</body>
+</html>
